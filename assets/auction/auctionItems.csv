@@ -618,3 +618,84 @@ Kompressor,ACO 35W kompressor. 40 l/min.,Tested,Gerät,C10,2026_00500
 VScom USB to serial,"4portar. Serial, RS422, RS485. ",Tested,Miscellaneous,C10,2026_00501
 SONY Video Kamera,Modell: AVC - 3250CE. Made in Japan.,Tested,Video,B05,2026_00502
 CCD-kamera,Philips LDH 0801/20 CCD-kamera.,Untested,Video,C10,2026_00503
+Tektronix 2465B ,"400MHz, 4 kanaler, kanal 3 och 4 svag färg.",Tested,Instrument,A04,2026_00504
+Analogt nätaggregat,Oltronix B603D analogt nätaggregat. ,Tested,Power supply,B05,2026_00505
+HP 3582A Spectrum Analyzer,"25 kHz med banankabelingång
+Frekvensmätning verkar fungera.",Tested,Instrument,A04,2026_00507
+UV ugn ,proMa-UV-Belichtungsgerät 1,Tested,Gerät,C10,2026_00508
+Soldering iron,"TEUBER AB, No. 1002, 273 - 454°C",Tested,Gerät,B05,2026_00509
+Analogt nätaggregat,"Oltronix B603D/S nätaggregat. 2 utgångar fungerar, 30V/1A var.",Tested,Power supply,C10,2026_00510
+Runt 5 kilo passiva komponenter,"Loot box med diverse passiva komponenter, runt 5 kg?",Other,Miscellaneous,C10,2026_00511
+Kamasa nyckelsats,Okomplett ,Tested,Miscellaneous,C10,2026_00512
+Silicon Graphics O2,Lyser upp och ger ett startljud. Kommer i en flyttkartong med massa skivor och tillbehör.,Lights up,Computer,B05,2026_00513
+Hexacon Temperature Control Soldering Station ,"Fungerar bra, blir varm. Har inte testat om värmen stämmer med de man ställer in.",Tested,Gerät,C10,2026_00514
+HP E3631A NÄTAGG,"Triple output, 6v 5A ±25v 1A. 6v-kanalen är dock trasig",Doesn't work,Power supply,B05,2026_00515
+Tektronix CT-5,"Högströmstrafo. Ström utväxling 1000:1, 3 kV peak",Untested,Gerät,B05,2026_00516
+Avometer 8 Multimeter,Passar fint i bokhyllan,Untested,Power supply,C10,2026_00517
+Mikroskop med stativ,"Verkar inte ha något märke.
+Justerbar zoom, har en lampa.",Tested,Gerät,A04,2026_00518
+Oltronix B 503,"Fungerar, men ger lite andra värden",Tested,Power supply,C10,2026_00519
+ABC80 ,"ABC80 kit, inkluderar dator, skärm, kasettspelare, manualer och diverse sladdar",Lights up,Computer,B05,2026_00520
+Analogt nätaggregat,"Oltronix B50-3DR. Två utgångar som funkar, dock låter fläkten sådär när man väljer 0-50V-läget.",Lights up,Power supply,C10,2026_00521
+ABC80,"Fullt ABC80 kit, inkluderar dator, skärm, kasettspelare, manualer, och diverse sladdar ",Lights up,Computer,B05,2026_00522
+Tektronix CT-4,"Hagströmstrafo, 3 kV pak. 1000:1 current",Untested,Instrument,B05,2026_00523
+Rover pompe Novax 10 oil,"Oljepump, kort testad och låter okej",Untested,Gerät,C10,2026_00524
+Weller EC 2002,En löd station. ,Tested,Gerät,C10,2026_00525
+Digital Multimeter,"Keithley 179A TRMS
+
+DC fungerar ej, men AC verkar fungera. Lite bökig, visar konstiga spänningar ibland",Other,Instrument,C10,2026_00526
+Oltronix B 603 D,Ger felaktiga värden. Behöver lite kärlek,Doesn't work,Power supply,C10,2026_00527
+Oltronix B603 D ,"2 av 3 rattar fungerar bra. 0-6 V och 0-30V fungerar bra, 0-60 fungerar ej. ",Other,Power supply,C10,2026_00528
+Powerbox3000 nätaggregat,"3kanaler 5V 3A 0-20V 2.5A 0-40V 1.25A
+20V kanalen glappar lite men fungerar annars bra.",Tested,Miscellaneous,B05,2026_00529
+ABC800,"ABC800 med ABC80 skärm, och lite extra sladdar. Ingår också en delvis öppnad flexskivenhet på 55W och 50Hz",Lights up,Computer,B05,2026_00530
+Cisco 892FSP Ethernet Switch ," 12VDC 2,5A",Untested,Computer,C10,2026_00531
+Vridtrafo,Gammal kontakt 😔,Untested,Gerät,B05,2026_00532
+Videoprocessor,"Qyalisys Mac Reflex videoprocessor, används för motion capture.",Lights up,Gerät,C10,2026_00533
+Salisbury högspänningskit,"2 par handskar, hjälm, två påsar och ryggsäck. ",Other,Miscellaneous,C10,2026_00534
+PrimeSense djupkamera,"RD1.09
+~1mm precision, 0.35-1.4m
+480p djupkamera, 960p färgkamera
+Ny, oanvänd",Untested,Instrument,B05,2026_00535
+Spänningsplotter,"Graphtec Thermal Arraycoder WR7700
+Plottar 8 kanalers med spänning och tid.
+4 rullar papper ingår",Tested,Instrument,A04,2026_00537
+icom ic-720,Hf all band transciever,Tested,Radio,A04,2026_00538
+"Nätagg, 2st ","20-29V 1000W 41,7A
+",Untested,Power supply,C10,2026_00539
+UV Ugn,isel Solectro Vakuum-UV-Blichtungsgerät 2.,Tested,Gerät,C10,2026_00540
+ASUS djupkamera,"Xtion PRO LIVE
+0.8m-3.5m
+Verkar likna den andra vi säljer",Untested,Instrument,C10,2026_00541
+Power supply system,"Telecom 48V PSU
+Delta dps300/600B-48-4 19 2u lvd",Lights up,Power supply,C10,2026_00542
+10g switch,Huawei layer 2 switch,Lights up,Computer,B05,2026_00543
+Oculus dev kit 2,"VR headset testkit, otestad",Untested,Video,C10,2026_00544
+R2001A,communications system analyzed.,Lights up,Instrument,A04,2026_00545
+Synchronizer/event generator,"JLCooper Electronics PPS-100, synchronizer/event generator. 19 tums rack för dig som vill ha en musikstudio från 90-talet.",Lights up,Audio,C10,2026_00546
+Stor tetrod?,"7500V, 2.8A på anod, 16KW ut",Untested,Gerät,C10,2026_00547
+Nätagg TPS-400,Bara en kanal funkar,Lights up,Power supply,C10,2026_00548
+Schyssta knappar,Knappar aom kanske fungerar,Untested,Gerät,C10,2026_00549
+2968 Tetra Radio Test Set,100kHz - 1 GHZ.,Lights up,Instrument,A04,2026_00550
+Oltronix nätagg,"STABPAC 42
+MB 5/6-4.5",Untested,Power supply,C10,2026_00551
+FPGA-kort,Xilinx Spartan 3 FPGA starter kit.,Untested,Miscellaneous,B05,2026_00552
+Cisco 2960-XR ,Gigabit network switch,Lights up,Gerät,B05,2026_00553
+Powerfully SM 120-13,Trasig - oklart problem,Doesn't work,Instrument,C10,2026_00554
+digimess HY3003-S ,Fungerar bra  upp til 30 V,Tested,Power supply,B05,2026_00557
+Tripple DC PSU Dagatron 5033,"Fungerar, något löst innuti",Tested,Power supply,C10,2026_00558
+Bench power supply,"LTRONIX B 502D 
+0-18V 3A PSU
+Utgångsspänningen är ungefär 0.7V under den inställda spänningen ",Tested,Power supply,C10,2026_00559
+HP 16500B Logikanalysator,Medföljer en datormus och lie annat bös,Lights up,Instrument,C11,2026_00560
+Bandmotor (conveyor belt),Med kontroller,Untested,Gerät,C11,2026_00561
+Miniräknare TI-83 Plus med Viewscreen,Ta dina beräkningar till en ny nivå!,Tested,Miscellaneous,C10,2026_00562
+ADS1259EVM-PDK,Evaluation board,Untested,Instrument,B05,2026_00563
+5st rotary encoders från hohners,11-24 VDC. Ser ut att vara i nyskick.,Other,Gerät,C11,2026_00564
+ADS1259EVM-PDK,Evaluation Board,Untested,Instrument,B05,2026_00565
+jänkaradapter,"230V till 110V 1.36A trafo
+150VA",Untested,Power supply,C11,2026_00566
+HP3456A 6.5 voltmeter,"6.5 siffror, testad för DCV, ACV, R.
+Bid 10VDC skiljer sig på 160uV från en 34401A, mäter motstånd inom rimliga värden.",Tested,Instrument,A04,2026_00567
+Wiltron 6628B,"Sveposcillator, 8-12.4GHz.
+Ger ut -2 till 15dBm, har GPIB tillval. Ger ut fin ton som dansar lite med något tiotal kHz hit och dit som en sveposcillator brukar göra.",Tested,Instrument,A04,2026_00568
