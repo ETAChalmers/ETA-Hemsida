@@ -1,101 +1,102 @@
 Title,Description,Status,Category,Location,ID
-PM5712 pulse generator,1 Hz-50MHz,Doesn't work,Instrument,C01,2026_00002
+PM5712 pulse generator,"1 Hz-50MHz.
+Stigtid 4 ns.",Doesn't work,Instrument,C01,2026_00002
 PRUSA i3 MK3,3D printer.,Tested,Gerät,A01,2026_00003
 PC sans GPU,"DDR 4 16GB Corsair ram
 Skylake Processor",Lights up,Computer,A01,2026_00004
 Wii Guitar Advance,,Untested,Nostalgia,C01,2026_00005
 Bondtech mk3s ,Startar och unloadar filament,Tested,Gerät,A01,2026_00006
-Aosta DA-8090 Camera,Broken Display,Doesn't work,Video,C01,2026_00007
-Electrical Box,,Tested,Miscellaneous,C01,2026_00008
+Aosta DA-8090 Camera,Trasig skärm,Doesn't work,Video,C01,2026_00007
+Kopplingsdosa,,Tested,Miscellaneous,C01,2026_00008
 Bensindunk 5L,,Tested,Miscellaneous,C01,2026_00009
-Steppermotordrivare ,Geckodrive G212 microstep drive.,Lights up,Gerät,C01,2026_00010
-skrivare,Brother HL-3140CW,Lights up,Computer,C01,2026_00011
-LCR-740 LCR BRIDGE,"0,1 – 1MΩ
+Stegmotordrivare ,Geckodrive G212 med microstepping ,Lights up,Gerät,C01,2026_00010
+Skrivare,Brother HL-3140CW,Lights up,Computer,C01,2026_00011
+LEADER LCR-740,"LCR-brygga.
+0,1 – 1MΩ
 1 mF – 100 pF
 10 μH – 100 H
 ×1 / ×10",Untested,Instrument,C01,2026_00012
 Mikroskop,"Fungerar, bra zoom, lampan funkar",Tested,Gerät,A01,2026_00013
-Asus Digi+ with cpu,"8x8GB Corsair 1600MHZ ddr3 
+Asus Digi,"8x8GB Corsair 1600MHZ DDR3 
 Mystery 5000 series Intel cpu
 ",Untested,Computer,A01,2026_00014
 Tokai TC-1603S,Kanske funkar om man ger den lite kärlek,Doesn't work,Radio,C01,2026_00015
 Oculus Rift,,Tested,Gerät,A01,2026_00016
-PM6300 RCL bridge,"1mH-10H, 10uF-10pF, 10ohm-1Mohm
-Active",Lights up,Instrument,B01,2026_00017
-MSI motherboard,"Mystery CPU, probably 5000 series
+PM6300 RCL bridge,"1 mH - 10 H, 
+10 uF - 10pF, 
+10 ohm - 1 Mohm",Lights up,Instrument,B01,2026_00017
+MSI-moderkort,"Mysteri CPU, 
+Antagligen 5000 serien
 4x4 GB ddr3 ram",Untested,Computer,C01,2026_00018
-Brother dcp-7065dn,Funkar? Testade inte print funktionen ,Tested,Gerät,B01,2026_00019
+Brother dcp-7065dn,Inte provat att skriva ut något,Lights up,Gerät,B01,2026_00019
 Jadever JWE-15K,Våg med olika funktioner. Olika enheter. Lcd display.,Tested,Gerät,C01,2026_00020
-Bell,,Tested,Miscellaneous,B01,2026_00022
-USP-350-48 transformer,"100-240V AC to 48V DC 
+Brandlarmsklocka,,Tested,Miscellaneous,B01,2026_00022
+MeanWell Nätdel,"100-240V AC till 48V DC 
 300 W",Untested,Component,C01,2026_00023
-HP 28C,Testad med en PSU och fungerar bra,Tested,Nostalgia,B01,2026_00024
-"3D skrivare, Flashforge Dreamer",Extruders can load and unload,Tested,Gerät,B01,2026_00025
+HP 28C Miniräknare,Testad med extern nätdel och fungerar bra,Tested,Nostalgia,B01,2026_00024
+"3D skrivare, Flashforge Dreamer",Laddar och laddar ut fillament,Tested,Gerät,B01,2026_00025
 Vakuumventil,"Vet ej om den är tät, ventilen rör på sig",Tested,Gerät,B01,2026_00026
-TI-92 miniräknare ,Fungerar bra. Ej tenta godkänd.,Tested,Nostalgia,B01,2026_00028
-VR Phone kit,,Tested,Miscellaneous,C01,2026_00029
-Bluetooth Speaker,Chalmers branded,Tested,Audio,C01,2026_00030
-Fibre dual channel controller,"QLogic ISP2312
-Missing fan",Untested,Component,C01,2026_00031
+TI-92 miniräknare ,Fungerar bra. Ej tentagodkänd.,Tested,Nostalgia,B01,2026_00028
+VR-brillor till mobilen,Kommer med fjärrkontroll,Tested,Miscellaneous,C01,2026_00029
+Blåtandshögtalare,Tryck med Chalmerslogga,Tested,Audio,C01,2026_00030
 "Stanley kompressor 1,5 HK 6 L","Effekt 1.1 kW
 Väger 9 kg.
 5A strömförbrukning.",Tested,Gerät,B01,2026_00032
 King of 2004,"5 hårddiskar, diskdrive, mystery grafikkort, hammare till skala",Untested,Computer,C01,2026_00033
 HP-35 miniräknare ,Testat med strömkälla och fungerar bra.,Tested,Nostalgia,A01,2026_00035
-Keyboard keycaps,Fina nice keycaps med bra kvalitet,Tested,Component,B01,2026_00036
+Tangentbordstangenter,Fina tangenter. Står bokstäver på de flesta,Tested,Component,B01,2026_00036
 Balance indicator gauge,,Doesn't work,Instrument,C01,2026_00037
 balance indicator gauge,,Doesn't work,Instrument,C01,2026_00038
 balance indicator gauge,,Doesn't work,Instrument,C01,2026_00039
-Diplexer filter,"30x MICROLAB/FXR 80-2170/2400-2500 MHz
-On ebay for 1000-2000kr ",Untested,Component,B01,2026_00040
-Zeiss reflektor eller lins,"Helt analog, förmodligen för mätning av något slag, via okänd våglängd av ljus
+Diplexer,30x MICROLAB/FXR 80-2170/2400-2500 MHz,Untested,Component,B01,2026_00040
+Zeiss kalibreringspinne,"Används för kalibrering av ett optiskt inspektionssystem.
 Art-nr:600.100.011",Other,Gerät,C01,2026_00041
 Cisco 2900 router,"1Gb? Router, dubblar som en fläkt",Lights up,Gerät,C01,2026_00042
-Cisco security apparatus,"Probably a firewall
+Cisco säkerhetsgrunka,"Antagligen en brandvägg eller något dylikt.
 100Mbit",Untested,Component,C01,2026_00043
-Cisco security spparatus,"Probably a firewall
-100Mbit",Untested,Component,C01,2026_00044
-Facit skrivmaskin,Bra skick. Bläck något tort men skriver. Alla funktioner verkar funka. Kommer i fin väska,Tested,Gerät,A01,2026_00045
+Cisco säkerhetsgrunka,"Antagligen en brandvägg eller något dylikt.
+100 Mbit",Untested,Component,C01,2026_00044
+Facitskrivmaskin,Bra skick. Bläck något tort men skriver. Alla funktioner verkar funka. Kommer i fin väska,Tested,Gerät,A01,2026_00045
 Dressler ara2000,"Antenn.
 50-2000 MHz  
 18-22 dB (NF: 2-3.5 dB)
 Aditya medföljer ej
 RX only!",Tested,Radio,A01,2026_00046
-macbook pro,Mid 2012 unibody? Laddare ingår,Untested,Computer,C01,2026_00048
-Anderson car amplifier,"4x50W RMS
-4x130W Max out
-4ohm",Untested,Audio,C01,2026_00049
-Michael Riedel Transformatorenbau,"Trafo, 3x500 Vac in, 24V 50A DV ut ",Untested,Power supply,C01,2026_00050
-"Timer/counter 120 MHz, Philips PM 6670",,Tested,Instrument,B01,2026_00051
-Power walker,"Egentligen UPS 
-8 portar för 250v 10A. Vaknar inte när man ger den ström och försöker slå igång",Doesn't work,Power supply,C01,2026_00052
+Macbook Pro,Mid 2012 unibody? Laddare ingår.,Untested,Computer,C01,2026_00048
+Anderson bilförstärkare,"4x50 W RMS
+4x130 W Max
+4 Ohm",Untested,Audio,C01,2026_00049
+Michael Riedel Transformatorenbau,"Trafo, 3x500 Vac in, 24V 50A DV ut 
+Mycket tysk.",Untested,Power supply,C01,2026_00050
+Philips PM 6670 Räknare.,120 MHz.,Tested,Instrument,B01,2026_00051
+PowerWalker UPS,8 portar för 250v 10A. Vaknar inte när man ger den ström och försöker slå igång,Doesn't work,Power supply,C01,2026_00052
 Casio Tonebank CT-636,Cool synth. Verkar ha kontakt för circuit bending?,Tested,Audio,C01,2026_00053
-Temperature selector,30 relays in one box ,Untested,Gerät,C01,2026_00054
-UPS,Uknown specs,Untested,Gerät,C01,2026_00055
-Melissa space heater,"Gives hear when powered , seems fully functioning
+Relälåda,"30, ungefär iaf, reläer i en låda",Untested,Gerät,C01,2026_00054
+UPS,Okänd spec,Untested,Gerät,C01,2026_00055
+Melissa space heater,"Blir varmt och gött när man kopplar in den.
 220V 2000W
 ",Tested,Miscellaneous,C01,2026_00056
-Kenwood 40MHz Oscilliscope,"Ingen chassi, saknar några rattar men går ändå att skruva på. Vissa spänningssteg är trasiga.",Tested,Instrument,B01,2026_00057
+Kenwood 40MHz Oscilloskop,"Ingen chassi, saknar några rattar men går ändå att skruva på. Vissa spänningssteg strular.",Tested,Instrument,B01,2026_00057
 Eaton UPS,5P1550i,Untested,Power supply,C01,2026_00058
-Daylight lightboard,Can be used to sketch on,Tested,Miscellaneous,C01,2026_00059
-"Timer/counter 120 MHz, Philips PM 6671",,Lights up,Instrument,C01,2026_00060
+Daylight ljusbord,Fungerar att skissa på.,Tested,Miscellaneous,C01,2026_00059
+Philips PM 6671 Timer/Räknare,120 MHz.,Lights up,Instrument,C01,2026_00060
 Gaskromatografikolonn,"50 Hz
 Säkring 2A
 Kan kopplas ihop med andra gaskromatografimaskiner",Lights up,Gerät,B01,2026_00061
-GPS performance meter,,Oöppnad,Gerät,C01,2026_00062
+GPS bilmätgrunka,,Oöppnad,Gerät,C01,2026_00062
 Datorfläkt Pure Wings 2,"Dimensioner 120x120x25
-Fan speed 1,500 rpm
-Noise level 19,2 db(A)",Oöppnad,Computer,C01,2026_00063
-Dator powersupply SFX POWER 2,"Av be quiet 300 W
+Hastighet 1500 rpm
+Brusnivå 19,2 dbA",Oöppnad,Computer,C01,2026_00063
+Datornätdel SFX POWER 2,"Av be quiet 300 W
 80-85% effektivitet",Untested,Computer,C01,2026_00064
 Effektmätarkit,"±120, 240, 400, 600V
 Max 6A
 Locket till fodralet är wack",Untested,Instrument,B01,2026_00065
-Switch D-Link DGS-105,5-port gigabit desktop switch,Oöppnad,Computer,C01,2026_00066
+Switch D-Link DGS-105,5-port gigabitswitch,Oöppnad,Computer,C01,2026_00066
 ASUS 2.4/5 GHz gigabit WiFi router,"RT-AC5300. Strömadapter finns ej, behöver 19V 3.5A. ",Untested,Gerät,B01,2026_00067
 Interface converter,"ATC-820
 Interfaceconvertar mellan USB och RS485",Oöppnad,Miscellaneous,C01,2026_00068
-PoE injector,"24V 0,5 A av Ubiquiti",Untested,Gerät,C01,2026_00069
+PoE injektor,"24V 0,5 A av Ubiquiti",Untested,Gerät,C01,2026_00069
 Infrared extensometer,"10-1000mm
 Halvöppen på sidorna, akta dig",Untested,Gerät,C01,2026_00070
 Låda med grenuttag,"Grenuttag och skarvsladdar i blandade färger.
@@ -103,20 +104,20 @@ Låda med grenuttag,"Grenuttag och skarvsladdar i blandade färger.
 Aktiv HF-antenn,"Dressler ARA 60, 40 kHz-60 MHz",Untested,Radio,C01,2026_00072
 Oscilloskop,"GDS-806S 60Mhz
 Verkar ta signalen, displayen och rattarna har sett bättre dagar",Lights up,Instrument,B01,2026_00073
-Full HD touchskärm,"iiyama ProLite T2252MSC. 10-point touch. 1920x1089, har DP, HDMI & VGA. ",Oöppnad,Video,A01,2026_00074
-Raspberrypi 3 B,Följer med adapter 8 gb SD kort samt skal. Har en lite trög microusb ingång samt tejp rester på skalet,Lights up,Computer,B01,2026_00075
-Nocturnal NF A4x10 Fan,"Liten fläkt, ny",Oöppnad,Computer,B01,2026_00076
-Portabel arbetslampa,"5000k, 38W LED
-10A brittisk kabel ingår",Oöppnad,Gerät,B01,2026_00077
-Nanokristallin toroidkärnor,"VACUUMSCHMELZE VITROPERM 500 F, 55x40x25 mm, 27st",Tested,Component,B01,2026_00078
-tc electronic DB8 MKII,tv transmission processor,Oöppnad,Gerät,B02,2026_00079
+Full-HD touchskärm,"iiyama ProLite T2252MSC. 10-point touch. 1920x1089, har DP, HDMI & VGA. ",Oöppnad,Video,A01,2026_00074
+Raspberry Pi 3B ,Följer med adapter och 8 gb SD kort samt skal. Har en lite trög microusb ingång samt tejprester på skalet,Lights up,Computer,B01,2026_00075
+Noctua NF A4x10 Datorfläkt,Antagligen sötast i världen.,Oöppnad,Computer,B01,2026_00076
+Portabel arbetslampa,"5000 K, 38W LED
+10 A brittisk kabel ingår",Oöppnad,Gerät,B01,2026_00077
+Nanokristallina toroidkärnor,"VACUUMSCHMELZE VITROPERM 500 F, 55x40x25 mm, 27st",Tested,Component,B01,2026_00078
+tc electronic DB8 MKII,Någon form av TV-processor.,Oöppnad,Gerät,B02,2026_00079
 Electrons Touch skärm,"FHD touch skärm IP66, extraordinärt tjockt glas.",Lights up,Video,B02,2026_00080
 "Skrivare, Xerox ColorQube 8570",,Doesn't work,Gerät,C02,2026_00081
-"Car audio amplifier, Andersson, CAA 2.1",720 W,Oöppnad,Audio,A01,2026_00082
-Be quiet! SFX POWER PSU,Max effekt 300 W,Tested,Power supply,B01,2026_00083
-19 inch rack thing,2 + spares. 1 contains a motorcontroller ish other contains something inductor like,Other,Miscellaneous,C02,2026_00084
-Giga rotorbord,"Väldigt tung, klarar nog mycket, fina lager.",Tested,Miscellaneous,B02,2026_00085
-"Car audio amplifier, Andersson, CAA 2.1",720 W,Untested,Audio,A01,2026_00086
+"Bilförstärkare Andersson, CAA 2.1",720 W,Oöppnad,Audio,A01,2026_00082
+Be quiet! SFX Nätdel PSU,Max effekt 300 W,Tested,Power supply,B01,2026_00083
+"Mystiskt 19""-rackbygge",Innehåller magnetik och annat spännande.,Other,Miscellaneous,C02,2026_00084
+Stort rotorbord,"Väldigt tung, klarar nog mycket, fina lager.",Tested,Miscellaneous,B02,2026_00085
+Bilförstärkare,720 W,Untested,Audio,A01,2026_00086
 DC-DC omvandlare,"Mascot typ 9260
 In 48V, ut 12V",Untested,Component,B02,2026_00087
 Datorgerät från förr,"Kan ha använts i någon digitalteknik kurs förr i tiden. Mycket smaskiga switchar, knapppar och kontakter. Om man behöver göra enkel matematik på ett bökigt sätt.",Tested,Gerät,C02,2026_00088
@@ -124,106 +125,105 @@ Datorgerät från förr,"Kan ha använts i någon digitalteknik kurs förr i tid
 "SPID Elektronik, Rot1proG",,Lights up,Instrument,C02,2026_00090
 Älgen emperor P-3203,Gammal jaktradio från förr. 3 Watt med 3 kanaler. Kanske kan byggas om till något skoj?,Untested,Radio,C02,2026_00091
 Högtryckspump,"Gelins MD 9/80 högtryckspump. Motorn kör, ej testad med vatten i.",Lights up,Gerät,C02,2026_00092
-Display unit,"Input 5V
-RJ45 connector",Untested,Miscellaneous,C02,2026_00093
+Industriell displayenhet,"5V In
+RJ45-kontakt",Untested,Miscellaneous,C02,2026_00093
 Topward 8110 funktionsgenerator,"Frekvensområde 0.1 Hz till 2 MHz. 3 signalfunktioner. VCF 0 till +5V.
 ",Tested,Instrument,B01,2026_00094
 Vattenfilter,"Den är blå, har möjligen lite vätska kvar, gjord i USA!",Lights up,Miscellaneous,C02,2026_00095
 Svetsslang för acetylen,"Gommaflex EN559, 20 bar",Untested,Miscellaneous,C02,2026_00096
-Philips PM 6603 ,Universal räknare med nixierör.  Räknarfunktionen har inte kunnat testas men kanske fungerar med en funktionsgenerator som har tillräckligt hög amplitud.,Lights up,Instrument,A01,2026_00097
+Philips PM 6603 ,"Universalräknare med nixierör.  Räknarfunktionen har inte kunnat testas men kanske fungerar, den händige löser det säkert.",Lights up,Instrument,A01,2026_00097
 AC-AC omvandlare EU—>USA,"Omvandlare från 230V 50Hz propp till 110V uttag, 300W.",Tested,Power supply,C02,2026_00098
-Trälåda,Fin trälåda med överaskningskreta innuti,Other,Miscellaneous,C02,2026_00099
+Gammal radio,Fin trälåda med en uråldrig radio.,Other,Radio,C02,2026_00099
 Tektronix 221 Digital Storage Ocilloscope ,Båda kanalerna verkar fungerar bra.,Tested,Instrument,B01,2026_00100
-Luxoroarts varmluftstation,300W,Tested,Miscellaneous,C02,2026_00101
-Raytheon vågledare,"Mysterium vågledare, möjligtvis switch, från Raytheon",Untested,Gerät,C02,2026_00102
-"Mini Desktop, Fujitsu Futro S720","AMD GX-217GA 1.65 GHz, 2 GB RAM",Lights up,Computer,B01,2026_00103
-Husqvarna Trefasmotor,"Trefasmotor av något slag av märke Husqvarna. Okänd modell och topologi. Det står ""De-La Fräs"" med tuschpenna på sidan",Untested,Miscellaneous,C02,2026_00104
+LuxorParts varmluftstation,300W,Tested,Miscellaneous,C02,2026_00101
+Vågledarpryl från Raytheon,"Mysteriumvågledare, möjligtvis switch, från Raytheon",Untested,Gerät,C02,2026_00102
+"MiniPC, Fujitsu Futro S720","AMD GX-217GA 1.65 GHz, 2 GB RAM",Lights up,Computer,B01,2026_00103
+Husqvarna Trefasmotor,Trefasmotor av något slag av märke Husqvarna. Vill minnas att den gick på läskigt hög spänning.,Untested,Miscellaneous,C02,2026_00104
 Multifunktionell termos,"1,2L
 Handtaget är lite wack",Tested,Miscellaneous,C02,2026_00105
 Topward TFG-8101 funktionsgenerator,"Frekvensområde 0.1 Hz till 2MHz. 4 funktioner.
 Upp till 20Vpeak to peak.",Tested,Instrument,B01,2026_00106
-Nema 34 bldc servo,FL86BLS98-48V-30440B Motor E6-4096-394 encoder från usdigital och drivare,Untested,Component,B01,2026_00107
+Nema 34 BLDC-servo,FL86BLS98-48V-30440B Motor E6-4096-394 kodgivare från usdigital och drivare,Untested,Component,B01,2026_00107
 IDL-600 Analog lab ,,Lights up,Gerät,C02,2026_00108
-MA 2405 dekad kondensator,0-100 nF kapacitansomfång.,Untested,Gerät,C03,2026_00109
+MA 2405 dekadkondensator,0-100 nF kapacitansomfång.,Untested,Gerät,C03,2026_00109
 Modul från stor UPS,"Två kraftiga tyristorer, troligen 178 A, 600 V.
 Två kraftiga dioder, troligen 100 A, 800 V.",Untested,Gerät,C03,2026_00110
-AC-servo,MTS SFD230 115-260VAC servo,Untested,Gerät,C02,2026_00111
-dynscan 1805 frekvensräknare,"8 siffror
+AC-servodrivare,MTS SFD230 115-260VAC servo,Untested,Gerät,C02,2026_00111
+Dynscan 1805 frekvensräknare,"8 siffror
 5 Hz - 8 MHz
 200Vpk max",Tested,Instrument,B02,2026_00112
 NEC PC-9821 Ra43,Fin gammal datorgrunka,Untested,Computer,C03,2026_00113
 Electrons Touchskärm,"OBS trasig backlight
 FHD touch skärm IP66, extraordinärt tjockt glas.",Other,Video,C03,2026_00114
 Hylsnyckelsats,Saknar spärrskaft samt förlängare ,Lights up,Miscellaneous,C03,2026_00115
-transformator,220 -> 26 v,Lights up,Miscellaneous,C03,2026_00116
-Hamec HM203-4,20MHz oscilloskop. Flimrar på ett acceptabelt sätt. Behöver nog repareras.,Lights up,Instrument,C03,2026_00117
+Transformator,220 -> 26 v,Lights up,Miscellaneous,C03,2026_00116
+Hamec HM203-4,20 MHz oscilloskop. Flimrar på ett acceptabelt sätt. Behöver nog repareras lite.,Lights up,Instrument,C03,2026_00117
 Signalgenerator,Wavetek 180 signalgenerator 1MHz,Tested,Instrument,C03,2026_00118
-CRT monitor,"Shibaden CRT monitor, fungerar ej",Doesn't work,Video,C03,2026_00119
+Katodstråleskärm,"Shibaden CRT-skärm, fungerar ej",Doesn't work,Video,C03,2026_00119
 Tektronix TM503,"Kit med multimeter, operationsförstärkare och funktionsgenerator. Maxfrekvens 1MHz",Lights up,Instrument,C03,2026_00120
 Antik volt och amperemeter ,Fungerar väl,Tested,Instrument,C03,2026_00121
 PRUSA Mk3,Var ETAs printer innan vi uppgraderade.,Tested,Gerät,A01,2026_00123
-Kodak Instamatic M5,8mm.Gammal filmkamera från 1966.  Kommer med en söt väska!,Untested,Nostalgia,C03,2026_00124
+Kodak Instamatic M5,8 mm filmkamera från 1966.  Kommer med en söt väska!,Untested,Nostalgia,C03,2026_00124
 Stormophone 6000,Finns tillhörande kablar,Untested,Radio,C03,2026_00125
 HP Designjet 650C,"Storformatsskrivare, mestadels fungerande, behöver nya bläckpatroner, försök att återuppliva gamla misslyckades ",Lights up,Miscellaneous,FRI,2026_00126
-Exacon Thermometer MC890å,Lyser upp och kanalerna verkar göra saker men ej testad eller kalibrerad,Lights up,Gerät,C03,2026_00127
-Hemmabyggd trefas labbnätagg,"Inkluderar isolationstrafo på 23A, vridtransformator, manöverpanel, ger trefas och likriktad ström ut. Ifrågesättbar konstruktion på vissa ställen, med fina komponenter",Untested,Gerät,C06,2026_00129
-Fujifilm kompakt digital kamera,Ta en bild med någons farmor. Kommer med manual,Untested,Miscellaneous,C03,2026_00130
+Exacon Thermometer MC890,Lyser upp och kanalerna verkar göra saker men ej testad eller kalibrerad,Lights up,Gerät,C03,2026_00127
+Hemmabyggd labbnätagg trefas,"Inkluderar isolationstrafo på 23A, vridtransformator, manöverpanel, ger trefas och likriktad ström ut. Ifrågesättbar konstruktion på vissa ställen, med fina komponenter",Untested,Gerät,C06,2026_00129
+Fujifilm kompaktdigitalkamera,Ta en bild med någons farmor. Kommer med manual,Untested,Miscellaneous,C03,2026_00130
 Oscilloskop Gould OS4020,Digital oscilloskop verkar fungera,Tested,Instrument,A02,2026_00131
-hf-signalgenerator,"Typ 412, 165khz-108Mhz",Untested,Instrument,C03,2026_00132
+HF-signalgenerator,"Typ 412, 165khz-108Mhz",Untested,Instrument,C03,2026_00132
 KMF PX781 kristallkalibrator,Kristallkalibrator för militära radiomottagare och radiosändare. Ingång för extern modulation.,Untested,Radio,C03,2026_00133
-Gigahertz A510 telefon,Är det dags för en tiktokdetox? Här är en oöppnad telefon  från Tyskland utan många sociala medier.,Oöppnad,Miscellaneous,C03,2026_00134
+Gigaset A510 telefon,Är det dags för en tiktokdetox? Här är en oöppnad telefon  från Tyskland utan många sociala medier.,Oöppnad,Miscellaneous,C03,2026_00134
 Oklar låda,En ratt och lite spakar. Hand ingår ej,Untested,Nostalgia,C03,2026_00135
 Tektronix type 549 oscilloskop ,Väldigt vacker,Untested,Instrument,B01,2026_00136
-Panasonic SL-CT490,Portabel CD-spelare. Kommer med fin cdhållare. 4.5 V DC in. 2 slots för laddningsbara batterier.,Lights up,Nostalgia,C03,2026_00137
+Panasonic SL-CT490,Portabel CD-spelare. Kommer med fin CD-hållare. 4.5 V DC in. 2 slots för laddningsbara batterier.,Lights up,Nostalgia,C03,2026_00137
 HP 16500C logikanalysator,"Kör modern mjukvara såsom X Window Server över 10Base-T eller thinnet, har touchskärm.
 Har många kanaler, verkar funka",Lights up,Instrument,B02,2026_00138
 Dataprecision 2440 voltmeter,Den har 6st fungerande nixierör. Väldigt fin.,Lights up,Gerät,A02,2026_00139
 Fluke-multimeter,8600a,Lights up,Instrument,C03,2026_00140
-Nordmende FSG 957,Video signal generator ,Untested,Video,C03,2026_00141
-projector,,Tested,Miscellaneous,C03,2026_00142
+Nordmende FSG 957,Video signalgenerator ,Untested,Video,C03,2026_00141
+OH-proj,,Tested,Miscellaneous,C03,2026_00142
 Nicolet PowerPro 610/100,"Oscilloskop, verkar inte funka. 2 kanaler",Doesn't work,Instrument,C03,2026_00143
 Simpson model 250,Multimeter. Lite löst satt i fodralet.,Untested,Instrument,C03,2026_00144
 ap radiotelefon,,Untested,Radio,C03,2026_00145
-Dell power connect 2724,Nätverks switch,Lights up,Miscellaneous,C03,2026_00146
+Dell power connect 2724,Nätverksswitch,Lights up,Miscellaneous,C03,2026_00146
 Gigabit 48 switch,HP J9728A,Lights up,Computer,B02,2026_00147
 Hioki Micro Hi Corder 8201,Multimeter plotter. Kommer med extra papper och batteri.,Tested,Instrument,A02,2026_00148
-Motor? 037 kW,"Motor, ser bra ut! 💀ingår drivrem och thingamajig",Untested,Gerät,C03,2026_00149
+Motor. 0.37 kW,"Motor, ser bra ut! Ingår drivrem och thingamajig",Untested,Gerät,C03,2026_00149
 Lithium batteri pack 24V,Den verkar oanvänd,Untested,Miscellaneous,B02,2026_00150
-Blandade massflödeskomponenter,"Vissa anpassade för gaser
-",Untested,Component,B02,2026_00151
+Blandade massflödesregulatorer,Olika flöden till lite olika gaser,Untested,Component,B02,2026_00151
 Polymeter radiometer,Type RV21. ,Untested,Instrument,C03,2026_00152
-Makerbot replicator 2,"3d skrivare, låter konstigt då den rör sig i en av leden, gick att byta filament",Lights up,Gerät,C03,2026_00154
+Makerbot replicator 2,"3D skrivare, låter konstigt då den rör sig i en av leden, gick att byta filament.",Lights up,Gerät,C03,2026_00154
 Resväska,Tom,Tested,Gerät,C03,2026_00155
-Sony projektorobjentiv,Modell VPLL-FM21. Inga synliga defekter,Untested,Video,B02,2026_00156
-Nätagg,"30V 2A max
+Sony projektorobjektiv,Modell VPLL-FM21. Inga synliga defekter,Untested,Video,B02,2026_00156
+Läbbnätaggregat,"30V 2A max
 CC och CV",Tested,Instrument,B02,2026_00157
 Gilson 305,Pump för HPLC (vätskekromatografi),Untested,Gerät,C03,2026_00158
-Variabel autotransformator,"Output 0-270V
+Justerbar autotransformator,"Output 0-270V
 Max output 2.4KVA, 9A
 Smått skum panel",Untested,Gerät,C03,2026_00159
-"Skum, ljudisolering",perfekt för hemmastudion!,Other,Miscellaneous,C03,2026_00160
+Ljudisolering av skumplast,perfekt för hemmastudion!,Other,Miscellaneous,C03,2026_00160
 Kuka KSD1-64 Servodrivare ,Modell E93DA143I4B531,Untested,Gerät,B02,2026_00161
-HP 430C bolometer,"Range 0,10 - 10 mW; -10 - 10dBm
+HP 430C bolometer,"Omfång 0,10 - 10 mW; -10 - 10dBm
 Kontakt som typ inte går att hitta
 ",Untested,Gerät,C03,2026_00162
 Agilent ADM1000,Flödesmätare,Untested,Miscellaneous,B02,2026_00163
 Fluke multimeter,"Den drar säkringen, behöver lite kärlek",Doesn't work,Instrument,C03,2026_00164
-pokal,"Fotbolls-VM
+Pokal,"Fotbolls-VM
 Vandringspris Cobs",Untested,Miscellaneous,C03,2026_00165
 Lamptransformator,,Untested,Gerät,C03,2026_00166
 Netgear GS108 Gigabit Switch ,Lyser upp och fungerar troligen,Lights up,Miscellaneous,C03,2026_00167
 Diaprpjektor,Kodak Carousel S-AV1000,Lights up,Video,C03,2026_00169
-3d Skanner tillbehör ,Tillbehör för NextEngine 2020i 3d skanner ,Untested,Miscellaneous,B02,2026_00170
-3d skanner,NextEngine 2020i 3d skanner,Other,Gerät,B02,2026_00171
-Diaprpjektor ,"Kodak Carousel S-AV 2050, dia ingår TD slides ingår",Lights up,Video,C03,2026_00172
+3D Skannertillbehör ,Tillbehör för NextEngine 2020i 3d skanner ,Untested,Miscellaneous,B02,2026_00170
+3D skanner,NextEngine 2020i 3d skanner,Other,Gerät,B02,2026_00171
+Diabildsprojektor ,"Kodak Carousel S-AV 2050, dia ingår TD slides ingår",Lights up,Video,C03,2026_00172
 Modellflygplan,Balsaträ DLG kit,Untested,Miscellaneous,C03,2026_00173
 Qualisys Mac reflex,"Motion tracking. 2 kameror, video processor, och en sync unit ",Lights up,Video,C03,2026_00174
-3d skrivare ,MakerBot Replicator 2 utan ström kabel,Untested,Gerät,C04,2026_00175
+3D-skrivare ,MakerBot Replicator 2 utan ström kabel,Untested,Gerät,C04,2026_00175
 X-Peak 3 Plus,In och urladdare för batterier. 11-15 V in. LCD display. Testad med spänningsaggregat.,Lights up,Nostalgia,C04,2026_00176
-Diaprojektor magasin 5st,80st slide tray,Oöppnad,Miscellaneous,C04,2026_00177
+Diaprojektormagasin 5st,80st slide tray,Oöppnad,Miscellaneous,C04,2026_00177
 Diaprojektormagasin 4st,80 slide tray,Oöppnad,Miscellaneous,C04,2026_00178
-HP 4951C protokollanalysator,väldigt portabel,Tested,Computer,C04,2026_00179
-Oszilloskop ,50Mhz TBS 1052B-EDU,Lights up,Instrument,B02,2026_00180
+HP 4951C protokollanalysator,Väldigt portabel. Mycket söt.,Tested,Computer,C04,2026_00179
+Oscilloskop ,50Mhz TBS 1052B-EDU,Lights up,Instrument,B02,2026_00180
 Macintosh plus,Inkl ett gäng disketter med mjukvara.,Tested,Computer,B02,2026_00181
 Oscilloskop,50Mhz TBS 1052B-EDU Skärm fungerar ej,Lights up,Instrument,C04,2026_00182
 Fluke 8000a digital multimeter,"Multimeter, nätagget är sönder. Kan fixas av den händige.
@@ -451,8 +451,8 @@ Har windows XP",Tested,Computer,B04,2026_00352
 4-kanaligt nätaggregat,"Metric labkraft LK4-01
 Kanaler 0-18v, 0- -18v, 5v, 24v. Ger rätt spänning, ström otestad. -18v kanalen ger fel spänning ibland ",Tested,Instrument,B04,2026_00353
 Movidrive compact,"Motordrivare, sew eurodrive",Untested,Gerät,C07,2026_00354
-Lödstation ,Weller WHS 40,Tested,Instrument,C07,2026_00355
-Voltmeter samt PSU all-in-one ,Den fungerar ganska bra som PSU. Den ger några volt mer kräm än den säger,Tested,Power supply,C07,2026_00356
+Weller WHS 40 ,Lödstation,Tested,Miscellaneous,C07,2026_00355
+Nätaggregat,"Den fungerar ganska bra, den ger några volt mer kräm än den säger",Tested,Power supply,C07,2026_00356
 Lödstation,Weller WHS 40,Tested,Instrument,C07,2026_00357
 Äldre dator, ,Tested,Computer,C08,2026_00358
 Portabelt oscilloskop ,"ScopeMaster 620
@@ -462,13 +462,14 @@ Antennrotor,"Okänd modell, lite rostig, otestad",Untested,Radio,C08,2026_00360
 Gammalt oscilloskop,"Saknar av/på knapp
 200ms-0.2us/cm
 ",Untested,Instrument,C08,2026_00361
-Audio video control center,STR-DE405. Surround sound,Lights up,Audio,B04,2026_00362
+Sony STR-DE405,"Surround sound
+Audio video control center",Lights up,Audio,B04,2026_00362
 Power Panel,"Skärm/dator med oklara tillbehör. Bootloopar, verkar sakna hårddisk. 24VDC in",Lights up,Computer,B04,2026_00363
 Olympia Splendid 33,En gammal typewriter,Tested,Nostalgia,C07,2026_00364
 Transformator från ETA '76,"125 till 12,9V, 0.4A",Untested,Miscellaneous,B04,2026_00365
-HP 435A power meter ,En RF kraft mätare,Tested,Miscellaneous,C07,2026_00366
+HP 435A RF effektmätare,Saknar prob,Tested,Instrument,C07,2026_00366
 Sanyo music Center G2915NK,"Vinylspelare, FM/SW/MW radio, kassettspelare, 8-track.
-Stereomikrofon, D-batterier eller huvudspänning.
+Stereomikrofon, D-batterier eller nätspänning.
 ",Tested,Audio,A03,2026_00367
 låda för utomhusbruk,Motorola,Lights up,Gerät,C08,2026_00368
 Back-UPS CS 500,4 batteri-backups,Lights up,Instrument,C08,2026_00369
@@ -477,94 +478,85 @@ Handhållen Spektrumanalysator,"1.3 GHz. Fungerade en gång i tiden, batterier s
 Tektronix P6045,Den luktar lite mystiskt,Untested,Instrument,C08,2026_00372
 TOA 1000 Automatic Microphone Mixer,"AX-1000A, står renrum på den. 8ingångar, XLR, phono, terminal block. Link styrning",Lights up,Audio,C08,2026_00373
 Receiver 8801A,Kontakt kunde inte hittas,Untested,Radio,C08,2026_00374
-HTC vive VR-kamera,,Untested,Miscellaneous,A03,2026_00375
 HTC vive,Headset + 2 kontrollers,Untested,Computer,A03,2026_00376
-Tektronix 503 Power Module,Kraft modul,Untested,Power supply,C08,2026_00377
-Dator,"Silicon graphics, octane",Lights up,Computer,A03,2026_00378
-Tektronix 503 Power module,Kraft modul,Untested,Power supply,C08,2026_00379
-Tektronix 503 Power Module,Kraft modul ,Untested,Power supply,C08,2026_00380
-HP ESP120 ,En PSU med 3kw effekt. Den har lite kräm iaf,Untested,Power supply,B04,2026_00381
+SGI Octane,Fin dator från förr,Lights up,Computer,A03,2026_00378
+Tektronix TM503 Power Module,Kraftmodul ,Untested,Power supply,C08,2026_00380
+HP ESP120 ,51.4V 57A,Untested,Power supply,B04,2026_00381
 3d glajjor,Inte värst snabba. Gul och blå. Viktor ingår ej ,Tested,Miscellaneous,C08,2026_00382
-nätagg,48v 10A,Untested,Power supply,C08,2026_00383
+Delta Elektronika nätaggregat,48V 10A,Untested,Power supply,C08,2026_00383
 Ericsson BML 231 201/1 ,Output 24V 700W ,Untested,Power supply,C08,2026_00384
 3kW PSU,"51.4 V, 57 A, har även en 5 V, 5 A utgång.",Untested,Power supply,B04,2026_00385
-Nätverkstestare ,HP 8753A 300kHz - 3 GHz. Kommer utan s-parameter testset,Tested,Instrument,A03,2026_00386
+HP 8757 SNA ,Med frontpanel från en 8753A.,Tested,Instrument,A03,2026_00386
 Loot box,Nice röd väska. Vad kan finnas här i? Bara vinnaren får veta (:,Other,Miscellaneous,FRI,2026_00387
-Dator,Impact 10000. Låter fint vid start up,Tested,Computer,A03,2026_00388
-Oscilloscope ,Metix OX530 30 MHz analog scope,Lights up,Instrument,C08,2026_00389
+SGI Impact 10000,Låter fint vid start up,Tested,Computer,A03,2026_00388
+Metix OX530 Oscilloskop,"30 MHz, analog",Lights up,Instrument,C08,2026_00389
 Lödjärn Weller 25W,Fungerar som den ska ,Tested,Gerät,C08,2026_00390
 Glödlampa,Stor glödlampa från förr.,Untested,Component,C08,2026_00391
 HeliCoil thread repair kit,"Has some parts, not full set. Main tool and some bits.",Untested,Miscellaneous,C08,2026_00392
 Speisebrücke A SBA 1000,Telecommunikation testgerät med en del kraft i sig.,Tested,Instrument,B04,2026_00393
-Valve controller,Used for opening/closing valves,Tested,Miscellaneous,C08,2026_00394
+Spjällmotor,För automatisering av ventilationsspjäll,Tested,Miscellaneous,C08,2026_00394
 Litium NMC batteri,24 V batteri.,Untested,Gerät,B04,2026_00395
 AC servo med broms,"KSY 468.30 MS-R6/S23/S25/SMEC
 Kan drivas med generisk servomotordrivare",Tested,Component,B04,2026_00396
-AC servo med broms,"KSY 468.30 MS-R6/S23/S25/SMEC
-Kan drivas med generisk servomotordrivare",Tested,Component,B04,2026_00397
 Bosch PST 750 PE,Sticksåg från Bosch,Untested,Gerät,C08,2026_00398
-Subwoofer ,Model no: MF0355,Untested,Audio,C08,2026_00399
+Creative MF0355 Subwoofer ,,Untested,Audio,C08,2026_00399
 HP 427A voltmeter ,Fungerar inte ,Doesn't work,Instrument,C08,2026_00400
 Mikrovågsugn,Fasett 700 w,Tested,Gerät,C09,2026_00401
-faradaylåda,,Untested,Gerät,C08,2026_00402
+faradaybur,,Untested,Gerät,C08,2026_00402
 Stornophone 5000,Transreciever för 146-174 MHz,Untested,Radio,C08,2026_00403
-VScom USB till Serial,USB till 4 serie portar,Untested,Gerät,C08,2026_00404
+VScom USB till Serial,USB till 4 seriella portar,Untested,Gerät,C08,2026_00404
 Manuell pick and place maskin.,Använder tryckluft och kamera för att plocka upp och placera.,Lights up,Instrument,C09,2026_00405
 Rokinon objektiv,"80-250mm, canon k-mount. Inga synliga defekter",Untested,Video,C08,2026_00406
 Batteridriven SWR mätare Matchbox,"800-1000Mhz
 Fungerar vid öppen krets",Lights up,Instrument,C09,2026_00407
 HP 427A voltmeter ,Fungerar bra,Tested,Instrument,C08,2026_00408
-UPS,APC Smart-UPS,Doesn't work,Miscellaneous,C08,2026_00409
+APC Smart-UPS 750,,Doesn't work,Miscellaneous,C08,2026_00409
 Westermo MD12,Korthållsmodem. Överföringshastighet 0-3400 bit/sekund.,Untested,Gerät,C08,2026_00410
 Lafayette HA-73,"Radio för citizen band, 27 MHz",Untested,Radio,C09,2026_00411
-Speaker pair,Sony SS-B1000 8 Ohm 120W max ,Untested,Audio,C09,2026_00412
-Tektronix osc,"Fin skärm, inget flimmer. Alla 4 kanaler funkar, har alla rattar. ",Tested,Instrument,A04,2026_00413
+Högtalarpar,Sony SS-B1000 8 Ohm 120W max ,Untested,Audio,C09,2026_00412
+Tektronix oscilloskop,"Fin skärm, inget flimmer. Alla 4 kanaler funkar, har alla rattar. ",Tested,Instrument,A04,2026_00413
 WI-FI Router,300 Mbps ,Oöppnad,Miscellaneous,C09,2026_00414
 Zodiac P-3006 D,Citizen Band radio med trasig antenn. Fungerar annars,Other,Radio,C08,2026_00415
-WI-FI router,300Mbps,Oöppnad,Miscellaneous,C09,2026_00416
+TP-link WI-FI router,300Mbps,Oöppnad,Miscellaneous,C09,2026_00416
 Tektronix 2235 100MHz Oscilloskop ,Flimrar lite.,Tested,Instrument,B04,2026_00417
-Universal Bridge,Component tester. Good condition ,Untested,Instrument,B04,2026_00418
+Universalbrygga,Kan användas för komponenttestning.,Untested,Instrument,B04,2026_00418
 Tektronix 2235,"Oscilloskop, 2 kanaler som inte funkar. Beam find funkar. Display funkar. Ett projekt för den händige. ",Lights up,Instrument,C08,2026_00419
 Artix 7 Evaluation Kit,"AC701
 Inkl kablar och tillbehör
 ",Untested,Component,B04,2026_00420
 Tongenerator,Går upp till 40kHz (100 x 400 p/s). Gammal jordlös väggkontakt,Untested,Instrument,C08,2026_00421
-Universal Voltmeter UV 4 Grundig electronic ,Lyser och ger felvärden. Behöver lite kärlek ,Doesn't work,Instrument,C09,2026_00422
-PSU,,Doesn't work,Power supply,C08,2026_00423
+Universal Voltmeter UV 4 Grundig electronic ,Lyser och ger felaktiga värden. Behöver lite kärlek ,Doesn't work,Instrument,C09,2026_00422
+Oltronix B60-10R,60V 10A. Smällde säkringen när den startades.,Doesn't work,Power supply,C08,2026_00423
 Konftel 800,Konferanstelefon. Power over ethernet.,Tested,Audio,C08,2026_00424
 Hitachi Oscilloscope V-555 50MHz,Verkar fungera som den ska.,Tested,Instrument,A04,2026_00425
 HF Linear Amplifier 150 plus,Ger lite extra kräm för långdistans sänding.,Tested,Radio,B04,2026_00426
 Radiola Operett 7617,Radio med bortplockad högtalare. Kommer i ett charmigt fodral. 1960-tal.,Untested,Radio,C08,2026_00427
 Lenovo ThinkCentre E73,"i7, 16 GB RAM",Lights up,Computer,A04,2026_00428
 Ljudförstärkare 2x400 W,"Avklippt väggkontakt, står att en kanal är trasig i slutsteget",Untested,Audio,C09,2026_00429
-PSU,"PS-300F Lafayette
-Max 3A. Ingen spänning på banankontakterna",Lights up,Power supply,C09,2026_00430
+Lafayette PS-300F,Max 3A. Ingen spänning på banankontakterna,Lights up,Power supply,C09,2026_00430
 Komponentlådor,Kommer med diverse komponenter,Tested,Miscellaneous,B04,2026_00431
-logic state analyzer,HP1600A,Lights up,Instrument,C09,2026_00432
+HP 1600A logic state analyzer,,Lights up,Instrument,C09,2026_00432
 Kingbo RMA218 flussmedel,"Kan innehålla bly. Denna produkten innehåller kemikalier som enligt delstaten Colifomia orsakar cancer, födelsedefekter och andra sjukdomar.",Untested,Miscellaneous,C09,2026_00433
 GTX 760?,Oklar lapp. MSI GPU av oklart slag,Untested,Computer,C09,2026_00434
 LF-Generator PP 6050 SK,Fungerar bra,Tested,Instrument,C09,2026_00435
-Söt multimeter från ITT instruments,Slut batteri,Untested,Instrument,C09,2026_00436
-function generator ,"1Hz-10kHz variable
-3mV-10V variable problem with buttons",Tested,Instrument,C09,2026_00437
+Söt multimeter från ITT instruments,,Untested,Instrument,C09,2026_00436
+Funktionsgenerator,"1Hz-10kHz, 3mV-10V, knappar mår inte jättebra",Tested,Instrument,C09,2026_00437
 Tektronix Oscilloskop ,Tektronix TAS 475 4:a kanaler 100MHz ,Tested,Instrument,A04,2026_00438
-isolator,Converter type 750B,Untested,Miscellaneous,C09,2026_00439
-Isolator ,Converter type 750B,Untested,Miscellaneous,C09,2026_00440
 Philips PM 3212,Oscilloskop med två kanaler. Fungerar ej men kan kanske lagas av den händige. ,Doesn't work,Instrument,C09,2026_00441
 Swedphone ZB940,,Untested,Gerät,C09,2026_00442
 T912 10MHz,Fungerar dåligt,Other,Instrument,C09,2026_00443
-isolator ,Converter type 750B,Untested,Miscellaneous,C09,2026_00444
+Mascot 750B DC-DC omvandlare ,"Troligtvis isolerad, 12V 4A",Untested,Miscellaneous,C09,2026_00444
 12V 38Ah bilbatteri,"Läser 12,7 V obelastat",Tested,Gerät,B05,2026_00445
-2st prober,Tektronix P6109B 100MHz 10X Passive Probe With Readout,Oöppnad,Instrument,C09,2026_00446
-OKI Microline 280,Chassis has a few broken places,Lights up,Gerät,C09,2026_00447
+2st prober,Tektronix P6109B 100MHz 10X Passiv prob,Oöppnad,Instrument,C09,2026_00446
+OKI Microline 280,"Nålmatrisskrivare, plasthöljer någorlunda sprucken",Lights up,Gerät,C09,2026_00447
 Magnetic TU6665,"Duplexfilter, 68-88 MHz.Tx 68.6 MHz. Rx 73.4 MHz",Untested,Radio,C09,2026_00448
-Kraftfullt nätagg,50A 1kW,Tested,Power supply,A04,2026_00449
+Kraftfullt nätagg,"Farnell, 50A/40V/1kW",Tested,Power supply,A04,2026_00449
 12V 38Ah batteri,Läser 12.8 V obelastat,Tested,Gerät,B05,2026_00450
-Skåp med bös elektronik ,Trevligt skåp.,Other,Miscellaneous,C09,2026_00451
-AM-FM signal generator,,Untested,Radio,B05,2026_00452
+Skåp med diverse elektronik ,Trevligt skåp.,Other,Miscellaneous,C09,2026_00451
+AM-FM signalgenerator,,Untested,Radio,B05,2026_00452
 ABB motor 3 fas,450 Watt ,Tested,Gerät,C09,2026_00453
 Telecourier väska ,"Den är låst, men går att fixa med rätt verktyg ",Oöppnad,Miscellaneous,C09,2026_00454
-Mean Well PSU,12v 24A output,Tested,Power supply,C09,2026_00455
+Mean Well PSU,12v 24A,Tested,Power supply,C09,2026_00455
 voltmeter RV11,,Tested,Instrument,B05,2026_00456
 Beckhoff AX5911,Industriell servo kontroller,Untested,Power supply,B05,2026_00457
 LCD projektor,"Mitsubishi WL2650U 1280x800
@@ -578,35 +570,31 @@ Drinkwell husdjursfontän,"Ser oanvänd ut. Funkar för katt, hund och dammrått
 Göteborgs Stads Kommunikationsradio,Storno CQM5332S. Ser lättanvänd ut på höljet.,Untested,Radio,C09,2026_00464
 Ethernet Gigabit switch,Cisco WS-C2980G. 80 portar,Lights up,Computer,B05,2026_00465
 800W PSU,"2x 12V 20A, 2x 5V 20A, 2x 15V 4A, 1x 24V 10A. Alla utgångar mäter rätt utan last. Lite exponerad 230V på baksidan",Tested,Power supply,A04,2026_00466
-Dymo PC-10 ,Elektronisk labelmaker,Untested,Gerät,C09,2026_00467
+Dymo PC-10 ,Elektronisk etikettskrivare,Untested,Gerät,C09,2026_00467
 GPIB-Ethernet,Kul för automatiseringsentusiaster. Står att den ska fungera,Untested,Instrument,B05,2026_00468
-GPIB-Ethernet,,Untested,Instrument,B05,2026_00469
 Tunn klient,Compaq Evo T20 tunn klient.,Untested,Computer,C09,2026_00470
-Nordyne nätagg,24V 12 A,Untested,Power supply,C09,2026_00471
+Nordyne batteriladdare,24V 12 A,Untested,Power supply,C09,2026_00471
 Världens gulligaste webcam,"USB, 800x600@30fps. ",Tested,Computer,C09,2026_00472
-ethernet switch,,Untested,Miscellaneous,B05,2026_00473
 Optiswitch Master 105,Ethernet switch ,Untested,Gerät,C09,2026_00474
-ethernet switch ,,Untested,Miscellaneous,B05,2026_00475
-Ethernet switch,,Untested,Miscellaneous,B05,2026_00476
-ethernet switch ,,Untested,Miscellaneous,B05,2026_00477
+ethernet switch ,,Untested,Computer,B05,2026_00477
 Philips Kassettspelare n2229,,Untested,Audio,C09,2026_00478
 Nvidia Quadro FX 5800,Äldre grafikkort. Har inte testats.,Untested,Nostalgia,C09,2026_00479
-JVC tape recorder,Mekanik verkar funka. Ej testad med tape,Lights up,Gerät,B05,2026_00480
-CISCO Air-CAP27021-E-K9,Router ,Untested,Miscellaneous,C09,2026_00481
+JVC bandinspelare,Mekanik verkar funka. Ej testad med magnetband,Lights up,Video,B05,2026_00480
+CISCO Air-CAP27021-E-K9,"Accesspunkt, 2.4/5GHz",Untested,Computer,C09,2026_00481
 temperature & humidity sensor,Without temperature probe,Tested,Instrument,C09,2026_00482
 Master View CS1716A,Switch för usb till PS/2 med 16 ingångar,Untested,Gerät,C09,2026_00483
 GPU: AMD Radeon R9 290,Gigabyte Radeon R9 290 Windforce OC 4GB,Untested,Component,B05,2026_00484
 SuperFAXModem ,,Doesn't work,Gerät,C09,2026_00485
 Tunn klient,Compaq T30 tunn klient,Lights up,Computer,C09,2026_00486
-LAB DC powersuply,120W (2x 30V 2A),Tested,Power supply,B05,2026_00487
-ENTTEC program ,De är för live shower ändra ljus och ljud,Lights up,Gerät,C09,2026_00488
+LAB DC powersuply,2x 30V 2A,Tested,Power supply,B05,2026_00487
+ENTTEC program ,Isärskruvad av något anledning. Till för kontroll av ljus?,Lights up,Gerät,C09,2026_00488
 Injusteringsinstrument,"TA VBI datorprogrammerat injusteringsinstrument för att mäta differenstryck, flöde och temperatur. Kommer med tillhörande utrustning.",Lights up,Instrument,B05,2026_00489
-Sony Sync Generator,För att synca video med input och output ,Lights up,Gerät,C09,2026_00490
+Sony Sync Generator,För att synchronisera video på någorlunda oklar sätt,Lights up,Video,C09,2026_00490
 Elektromagnet ASEA,Tagen från ETAs f.d hiss,Other,Miscellaneous,B05,2026_00492
 Projector Sony VPL-PX20,,Tested,Video,A04,2026_00493
-Crystal Eyes Stereographic ,Makes a 3d view from your sceeen.,Tested,Nostalgia,A04,2026_00494
+Crystal Eyes Stereographic ,Låter dig uppleva världen i 3D,Tested,Nostalgia,A04,2026_00494
 Effektpotentiometer,"50 Ohm, 630W, 3.15A effektpotentiometer.",Tested,Gerät,C09,2026_00495
-Printer Epson P50,No ink cartridge,Lights up,Gerät,B05,2026_00496
+Skrivare Epson P50,Saknar bläckpatroner,Lights up,Computer,B05,2026_00496
 Trefas trafo,"1st 210varv ø2,4mm.
 1st 100varv ø3mm.
 2st 100varv ø1,7mm.
@@ -622,11 +610,11 @@ Tektronix 2465B ,"400MHz, 4 kanaler, kanal 3 och 4 svag färg.",Tested,Instrumen
 Analogt nätaggregat,Oltronix B603D analogt nätaggregat. ,Tested,Power supply,B05,2026_00505
 HP 3582A Spectrum Analyzer,"25 kHz med banankabelingång
 Frekvensmätning verkar fungera.",Tested,Instrument,A04,2026_00507
-UV ugn ,proMa-UV-Belichtungsgerät 1,Tested,Gerät,C10,2026_00508
+UV-belysningsgerät,proMa-UV-Belichtungsgerät 1,Tested,Gerät,C10,2026_00508
 Soldering iron,"TEUBER AB, No. 1002, 273 - 454°C",Tested,Gerät,B05,2026_00509
 Analogt nätaggregat,"Oltronix B603D/S nätaggregat. 2 utgångar fungerar, 30V/1A var.",Tested,Power supply,C10,2026_00510
 Runt 5 kilo passiva komponenter,"Loot box med diverse passiva komponenter, runt 5 kg?",Other,Miscellaneous,C10,2026_00511
-Kamasa nyckelsats,Okomplett ,Tested,Miscellaneous,C10,2026_00512
+Kamasa hylssats,Inkomplett,Tested,Miscellaneous,C10,2026_00512
 Silicon Graphics O2,Lyser upp och ger ett startljud. Kommer i en flyttkartong med massa skivor och tillbehör.,Lights up,Computer,B05,2026_00513
 Hexacon Temperature Control Soldering Station ,"Fungerar bra, blir varm. Har inte testat om värmen stämmer med de man ställer in.",Tested,Gerät,C10,2026_00514
 HP E3631A NÄTAGG,"Triple output, 6v 5A ±25v 1A. 6v-kanalen är dock trasig",Doesn't work,Power supply,B05,2026_00515
@@ -635,12 +623,11 @@ Avometer 8 Multimeter,Passar fint i bokhyllan,Untested,Power supply,C10,2026_005
 Mikroskop med stativ,"Verkar inte ha något märke.
 Justerbar zoom, har en lampa.",Tested,Gerät,A04,2026_00518
 Oltronix B 503,"Fungerar, men ger lite andra värden",Tested,Power supply,C10,2026_00519
-ABC80 ,"ABC80 kit, inkluderar dator, skärm, kasettspelare, manualer och diverse sladdar",Lights up,Computer,B05,2026_00520
 Analogt nätaggregat,"Oltronix B50-3DR. Två utgångar som funkar, dock låter fläkten sådär när man väljer 0-50V-läget.",Lights up,Power supply,C10,2026_00521
-ABC80,"Fullt ABC80 kit, inkluderar dator, skärm, kasettspelare, manualer, och diverse sladdar ",Lights up,Computer,B05,2026_00522
-Tektronix CT-4,"Hagströmstrafo, 3 kV pak. 1000:1 current",Untested,Instrument,B05,2026_00523
+ABC80,"Fullt ABC80 kit, inkluderar dator, skärm, kasettspelare, manualer, och diverse sladdar. Verkar inte må väldigt bra.",Lights up,Computer,B05,2026_00522
+Tektronix CT-4,"Hagströmstrafo, 3 kV peak. 1000:1 current",Untested,Instrument,B05,2026_00523
 Rover pompe Novax 10 oil,"Oljepump, kort testad och låter okej",Untested,Gerät,C10,2026_00524
-Weller EC 2002,En löd station. ,Tested,Gerät,C10,2026_00525
+Weller EC 2002,En lödstation. ,Tested,Gerät,C10,2026_00525
 Digital Multimeter,"Keithley 179A TRMS
 
 DC fungerar ej, men AC verkar fungera. Lite bökig, visar konstiga spänningar ibland",Other,Instrument,C10,2026_00526
@@ -649,7 +636,7 @@ Oltronix B603 D ,"2 av 3 rattar fungerar bra. 0-6 V och 0-30V fungerar bra, 0-60
 Powerbox3000 nätaggregat,"3kanaler 5V 3A 0-20V 2.5A 0-40V 1.25A
 20V kanalen glappar lite men fungerar annars bra.",Tested,Miscellaneous,B05,2026_00529
 ABC800,"ABC800 med ABC80 skärm, och lite extra sladdar. Ingår också en delvis öppnad flexskivenhet på 55W och 50Hz",Lights up,Computer,B05,2026_00530
-Cisco 892FSP Ethernet Switch ," 12VDC 2,5A",Untested,Computer,C10,2026_00531
+Cisco 892FSP brandvägg," Tar in 12VDC 2,5A",Untested,Computer,C10,2026_00531
 Vridtrafo,Gammal kontakt 😔,Untested,Gerät,B05,2026_00532
 Videoprocessor,"Qyalisys Mac Reflex videoprocessor, används för motion capture.",Lights up,Gerät,C10,2026_00533
 Salisbury högspänningskit,"2 par handskar, hjälm, två påsar och ryggsäck. ",Other,Miscellaneous,C10,2026_00534
@@ -671,7 +658,7 @@ Power supply system,"Telecom 48V PSU
 Delta dps300/600B-48-4 19 2u lvd",Lights up,Power supply,C10,2026_00542
 10g switch,Huawei layer 2 switch,Lights up,Computer,B05,2026_00543
 Oculus dev kit 2,"VR headset testkit, otestad",Untested,Video,C10,2026_00544
-R2001A,communications system analyzed.,Lights up,Instrument,A04,2026_00545
+Motorola R2001A,Communications system analyzer.,Lights up,Instrument,A04,2026_00545
 Synchronizer/event generator,"JLCooper Electronics PPS-100, synchronizer/event generator. 19 tums rack för dig som vill ha en musikstudio från 90-talet.",Lights up,Audio,C10,2026_00546
 Stor tetrod?,"7500V, 2.8A på anod, 16KW ut",Untested,Gerät,C10,2026_00547
 Nätagg TPS-400,Bara en kanal funkar,Lights up,Power supply,C10,2026_00548
@@ -682,17 +669,19 @@ MB 5/6-4.5",Untested,Power supply,C10,2026_00551
 FPGA-kort,Xilinx Spartan 3 FPGA starter kit.,Untested,Miscellaneous,B05,2026_00552
 Cisco 2960-XR ,Gigabit network switch,Lights up,Gerät,B05,2026_00553
 Powerfully SM 120-13,Trasig - oklart problem,Doesn't work,Instrument,C10,2026_00554
-digimess HY3003-S ,Fungerar bra  upp til 30 V,Tested,Power supply,B05,2026_00557
+digimess HY3003-S ,"Fungerar bra, upp till 30V",Tested,Power supply,B05,2026_00557
 Tripple DC PSU Dagatron 5033,"Fungerar, något löst innuti",Tested,Power supply,C10,2026_00558
-Bench power supply,"LTRONIX B 502D 
+Bench power supply,"OLTRONIX B 502D 
 0-18V 3A PSU
 Utgångsspänningen är ungefär 0.7V under den inställda spänningen ",Tested,Power supply,C10,2026_00559
 HP 16500B Logikanalysator,Medföljer en datormus och lie annat bös,Lights up,Instrument,C11,2026_00560
-Bandmotor (conveyor belt),Med kontroller,Untested,Gerät,C11,2026_00561
+Bandmotor (conveyor belt),Med kontroller/VFD. Snackar profibus,Untested,Gerät,C11,2026_00561
 Miniräknare TI-83 Plus med Viewscreen,Ta dina beräkningar till en ny nivå!,Tested,Miscellaneous,C10,2026_00562
-ADS1259EVM-PDK,Evaluation board,Untested,Instrument,B05,2026_00563
+ADS1259EVM-PDK,"Evaluation board,
+24 bit 14ksps ADC",Untested,Instrument,B05,2026_00563
 5st rotary encoders från hohners,11-24 VDC. Ser ut att vara i nyskick.,Other,Gerät,C11,2026_00564
-ADS1259EVM-PDK,Evaluation Board,Untested,Instrument,B05,2026_00565
+ADS1259EVM-PDK,"Evaluation Board,
+24 bit 14ksps ADC",Untested,Instrument,B05,2026_00565
 jänkaradapter,"230V till 110V 1.36A trafo
 150VA",Untested,Power supply,C11,2026_00566
 HP3456A 6.5 voltmeter,"6.5 siffror, testad för DCV, ACV, R.
