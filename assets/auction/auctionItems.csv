@@ -311,7 +311,8 @@ HP 3326A Two Channel Synthesizer,"13 MHz, två kanalerna funkar utmärkt ",Teste
 Tektronix TDS 744A,Fungerar jätte bra,Tested,Instrument,A02,2026_00246
 kepco regulated dc supply,"325V, massa coola rör",Tested,Instrument,A02,2026_00247
 pallbockar,4 st max 3 ton,Untested,Miscellaneous,C05,2026_00248
-HP 8620C,"Sweep Oscillator, lyser upp, oscillerar, men ej testat svepfunktion",Untested,Instrument,B03,2026_00249
+HP 8620C,"Sweep Oscillator, lyser upp, oscillerar, men ej testat svepfunktion.
+Plug-in 86241A 3.2-6.5GHz.",Untested,Instrument,B03,2026_00249
 CQ-generator,Fungerar dåligt,Doesn't work,Radio,C05,2026_00250
 B32-10R nätagg,Verkar funka men går typ inte att justera spänningen,Tested,Power supply,C05,2026_00251
 HP server,"2x Intel xeon E5345 2.33GHz quad core, 64gb RAM",Lights up,Computer,C05,2026_00252
@@ -688,3 +689,160 @@ HP3456A 6.5 voltmeter,"6.5 siffror, testad för DCV, ACV, R.
 Bid 10VDC skiljer sig på 160uV från en 34401A, mäter motstånd inom rimliga värden.",Tested,Instrument,A04,2026_00567
 Wiltron 6628B,"Sveposcillator, 8-12.4GHz.
 Ger ut -2 till 15dBm, har GPIB tillval. Ger ut fin ton som dansar lite med något tiotal kHz hit och dit som en sveposcillator brukar göra.",Tested,Instrument,A04,2026_00568
+Norma Ampmeter,Fungerar ej,Doesn't work,Instrument,C11,2026_00569
+IPG 6-vägs beam switch,"1-till-6 fiber laser väljare som pallade 6kW på 1064nm. Har blåst en tätning för vattenkylning av optik, och drunknade den. Saknar lite delar, såsom flödesmätare.",Doesn't work,Gerät,FRI,2026_00570
+Marconi Microwave Power Meter Type 6598,Mäter effekt för mikrovågsfrekvenser. Portabel med batteri. -20 till 10 dBm. Lyste upp en kort stund innan den dog. Kanske kan repareras.,Doesn't work,Instrument,C11,2026_00571
+IPG YLR-600 6kW fiber laser,"Har fungerat en gång i tiden, optiken och själva laserbitar borde funka. Vissa grejer kan behöva tjuvkopplas. En av 10 600W-moduler har dött, är avstängd i mjukvara.
+Väger ganska mycket, måste vattenkylas, har en 63A handske.",Other,Gerät,FRI,2026_00573
+Powerbox 3000,"Har två outputs 
+0-40V, 1,25 A
+0-20 V, 2.5 A
+Fungerar bra",Tested,Instrument,C11,2026_00574
+Radial Beam Power Tetradode,Eimac,Untested,Component,C11,2026_00575
+Powerbox 3000,"Två outputs 
+0-40 V 1.25 A
+0-20 V 2.5 A(trasig display)
+",Tested,Instrument,C11,2026_00576
+Fluke multimeter fodral,"Kompatibel med Fluke 20, 70, 100, 170 serie digitala multimetrar ",Oöppnad,Miscellaneous,C11,2026_00577
+Aqiris chassi med diverse moduler,"Acqiris med medföljande moduler:
+2x Xc200, DC440, DC252, PXI 8750. Blå låda med andra tillhörande delar.",Lights up,Instrument,B05,2026_00578
+HP 7035B X-Y Recorder,,Lights up,Instrument,B05,2026_00579
+Slipmaskin Black & Decker,Fungerar,Tested,Miscellaneous,C11,2026_00580
+HP 8642A Signalgenerator,0.1 - 1050 MHz,Tested,Instrument,A04,2026_00581
+Metcal STSS-PS2V-02,Har ett OK klistermärke på sig.,Lights up,Instrument,A04,2026_00582
+RND LAB Digital Power Supply ,"0-60V, 0-3A
+Med 2 USB portar",Tested,Power supply,B05,2026_00583
+Metcal STSS-PS2V-02,Har ett OK-klistermärke på sig,Lights up,Instrument,A04,2026_00584
+Powerbox 3000 PSU,"0-40 V 1.25 A
+0-2 V 2.5 A
+Displayen stämmer inte",Other,Power supply,C11,2026_00585
+Antik amperemeter,"En antik, analog amperemeter. Ingång för 0-12A och en ingång för 0-24A. ",Tested,Instrument,C11,2026_00586
+HP 8158B Optical attenuator,"1300/1500nm, märkt ""DEFEKT!""",Lights up,Instrument,B05,2026_00587
+Vattenkyl Riedel PC160.02-NZ-DIS,"Fet vattenyklare/värmare för lasermaskiner. Pallar 20kW kyleffekt. Har 2 slingor, en för optik, en för laser. Fungerade när den togs ur bruk.",Other,Gerät,FRI,2026_00588
+acdc inc. Elektronik last EL 750,"En elektronisk last 
+0-60 V upp till 200 A",Tested,Instrument,B05,2026_00589
+Nätverksserver,"NTS-200 Network Time Server
+Lite småtrasig display",Tested,Gerät,C11,2026_00590
+HP 66312A Dynamic Measurement DC Source ,0-20V / 0-2A,Lights up,Instrument,C11,2026_00591
+Rittal rackskåp,"800mm total djup, 600mm mellan monteringsskenor.
+Har en del kablage och annat bös i sig.",Other,Miscellaneous,FRI,2026_00592
+Oltronix LS 7DS likriktare,"En rörbaserad och variabel stabiliserad likriktare i vintagestil. Utgångsspänning 1: 0-500 V DC och 2: 0–240 V DC. Drivs med 220 V 50 Hz, 3A men behöver specialkabel.
+",Untested,Instrument,C11,2026_00593
+Mettler PE22 Våg,0-23000g. fluktuerar +- 20g. går säkert att kalibrera med lite tålamod,Other,Instrument,C11,2026_00594
+Rittal dubbel-rackskåp,"Har avnänts för batterilager, har 10st tuffa hyllor. Har hårdvara för sammankoppling av de två skåpen. 800mm inre djup, 1900mm inre höjd",Other,Miscellaneous,FRI,2026_00595
+Original Prusa i3 MK3S,Klarar self-test,Tested,Gerät,3D-printer,2026_00596
+Firewall Fortigate 90D,,Lights up,Computer,B05,2026_00597
+Aim TTi CPX400SP 420W DC Nätaggregat ,60V/20A Max. Startar ej.,Doesn't work,Power supply,C11,2026_00598
+HP 8116A Funktionsgenerator,50MHz,Tested,Instrument,B05,2026_00599
+Lödstation,Weller MT 1500,Lights up,Instrument,C11,2026_00600
+PBI Dansensor SGI-3,Syrenivåmätare för svetsgaser,Lights up,Instrument,B05,2026_00601
+Mean Well PSP-500-24,Nätagg 24V 20.8A,Untested,Power supply,B06,2026_00602
+Bosytro PSU," 600 W 48V 
+",Tested,Power supply,B06,2026_00603
+HP 5345A Elektronisk räknare,,Lights up,Instrument,C11,2026_00604
+Marconi instruments radio communications test set 2955,Radiotestare från 80-talet. Med instruktionsmaual.,Untested,Instrument,A04,2026_00605
+Lab.Gruppen NLB-60E,Nomadlink/Ethernet brygga som kan användas för att koppla upp ett subnät av andra Lab Gruppen C Series eller FP+ Series förstärkare. ,Lights up,Gerät,B06,2026_00606
+Back-UPS ES 700 Batteri,Ladda Ladda Ladda,Untested,Miscellaneous,C11,2026_00607
+Cisco SG200-08,Gigabit Smart Switch 8 portar. Managerad,Tested,Computer,C11,2026_00608
+Cisco SG200-08,En till,Tested,Computer,C11,2026_00609
+15x Infineon FP35R12W2T4,"IGBT modul, trefas likriktare, 3x halvbrygga, broms-IGBT. 1200V Vceo, 35A.",Untested,Component,B06,2026_00610
+BenQ WXGA projektor,"Fungerar bra
+1280x800",Tested,Video,B06,2026_00611
+Batteri Litium,"OneWheel.
+uppmätt 65V ",Tested,Component,B06,2026_00612
+TTI CPX400DP,"Dubbel 420W labbnätagg, 60V 20A max, USB/GPIB/ETH/RS232. Kortsluten ingång enl. Lapp",Doesn't work,Power supply,B06,2026_00613
+lipo batteri,"Uppmätt 22V, 
+spec: 22.2V 30C 8Ah 176Wh",Tested,Component,B06,2026_00614
+lipo batteri,"Uppmätt 22V, 
+spec: 22.2V 30C 8Ah 176Wh",Tested,Component,B06,2026_00615
+lipo batteri,"Uppmätt 22V, 
+spec: 22.2V 30C 8Ah 176Wh",Tested,Component,B06,2026_00616
+TTI CPX400DP,"Dubbel 420W labbnätagg, 60V 20A max, USB/GPIB/ETH/RS232. Kortsluten ingång och saknar kylklammer enl. Lapp",Doesn't work,Power supply,B06,2026_00617
+lipo batteri,"Uppmätt 22V, 
+spec: 22.2V 30C 8Ah 176Wh",Tested,Component,B06,2026_00618
+Ericsson Buss-skärm,"Ingång på 230 V, 50Hz. Blinkar och gör lite tester när man ger den väggström. Kontroll över RS-422 via dator. Kan bli ett kul projekt.",Lights up,Component,FRI,2026_00619
+Windriver visionprobe 2 ,En JTAG testare. Ser ut att vara i bra skick. Manualer och mjukvara nedföljer.,Lights up,Gerät,A05,2026_00620
+Kepco HB8AM,5 fina elektronrör är i. 0-325V  800 mA. Med analog amper och voltmeter,Untested,Power supply,B06,2026_00621
+Probstation för halvledare,"Med dator(utan HDD), kamera till tillhörande fint mitutoyo mikroskop (!), X-Y stage med joystick.",Untested,Gerät,PROB,2026_00622
+Kepco HB8AM,Spänningsaggregat med likström. 115/230V inspänning. Avklippt kabel på ingången. Utgång 0-400V och 0-800 mA. Det finns 5 stycken fräsiga elektronrör på baksidan.,Untested,Instrument,C11,2026_00623
+hp 8735B Pin Modulator X-band,8.2-12.4Ghz,Untested,Gerät,C11,2026_00624
+HP 6633A ,"0-60V 0-2A 
+Fungerade en liten stund och nu verkar den inte starta. Behöver lite kärlek för att få igång troligen.",Other,Power supply,B06,2026_00625
+3M 2080 projektorpanel,"Kommer i låda med tillhörande kabel och tysk bruksanvisningsmanual. Ingång +9V DC, 1000/300 mA.",Untested,Gerät,C11,2026_00626
+Tektronix TAS 475 Oscilloskop ,100 MHz 4 kanaler digitalt. Fungerar jätte bra ,Tested,Instrument,B06,2026_00627
+HP DL385G2,"AMD opteron quad core, 64GB DDR2 ECC",Tested,Computer,C11,2026_00628
+Force 4 Washburn Bas,"Medhaver trasig morsekillswitch.
+Fungerar bra.
+",Tested,Audio,C11,2026_00629
+Optisk avvägare ,"Wild NAK0, trasig. Fungerar som kikare",Doesn't work,Instrument,C11,2026_00630
+HP DL380G5,"32GB DDR2 ECC
+intel xeon",Tested,Computer,C11,2026_00631
+HP DL380G5,"32GB DDR2 ECC
+intel xeon",Tested,Computer,C11,2026_00632
+Delta PSU,"12 V 20.83 A
+",Lights up,Power supply,C11,2026_00633
+hp 8112A Pulse Generator 50Mhz,Verkar fungera bra vid 50Mhz,Tested,Instrument,B06,2026_00634
+Heathkit ET-3300,"Breadboardmodul för att kunna koppla upp enkla kretsar. Har följande ingångar +-12VDC,100mA och +5VDC 1.5A. Kopplas in till vägguttag. ",Lights up,Gerät,C11,2026_00635
+Delta PSU ,12V 20.83 A,Lights up,Power supply,C11,2026_00636
+hp 8112A Pulse Generator 50Mhz,"Fungerar ej
+Gör ljud",Doesn't work,Gerät,C11,2026_00637
+COM-TALK 2 st,Telefon med 3 kanaler. Fungerar bra om man är på samma nät.,Tested,Nostalgia,C11,2026_00638
+hp 524L Electronic counter,6st Nixierör,Untested,Instrument,B06,2026_00639
+Verktygstavla,Blå och fin,Tested,Miscellaneous,FRI,2026_00640
+HP ProCurve Switch,24 st gigabit portar,Lights up,Gerät,C11,2026_00641
+mascot 8822 nätagg,"13.2V 10A, perfekt för radio",Lights up,Power supply,B06,2026_00642
+Symmetricon NTS150,Tidserver med gps och ntp som källor,Untested,Computer,C11,2026_00643
+HF linjärförstärkare,"ZETAGI B150
+26-30 MHz, 100 W",Untested,Radio,B06,2026_00644
+HP xw440 Workstation,Har windows Xp professional.,Oöppnad,Computer,C11,2026_00645
+CB radio Lafayette HB-860 A AM/FM,Typgodkännande från Televerket. Tokai mic ingår.,Tested,Radio,A05,2026_00646
+UHF kavitetsfilter,"PROCOM DPF 70/6
+Justerbart, just nu på TX 426.05 MHz, RX 420.05 MHz",Untested,Radio,B06,2026_00647
+Hydraulcylinder med pump,"Ca 80cm lång, förskjutning på ca 70cm??",Untested,Gerät,C11,2026_00648
+Procom DPF70/6 Duplex transreciever ,400-470 MHz. 6 kavitetets duplex filter.,Untested,Radio,B06,2026_00649
+Motorola GM350,Typkod MD314BA,Tested,Radio,B06,2026_00650
+2m linjärförstärkare,"Daiwa LA-2080H
+144-148 MHz, 80W",Untested,Radio,B06,2026_00651
+Back-UPS Pro 420,"UPS, 4st C-14 på baksidan",Doesn't work,Power supply,C11,2026_00653
+Stora trådlindade motstånd,C.a 17st,Other,Component,C11,2026_00654
+Proxi Module 100W,Trådlös laddning grunka. Rx och Tx modulen medföljer.,Untested,Gerät,C11,2026_00655
+10t lastcell Vetek,"PA6181-10T, 3mV/V, ska ta 10 ton",Untested,Component,B06,2026_00656
+2st SEW MOVIDRIVE Servidrivare,"400V 3-fas in, 2.4 kVA ut.
+0-180 Hz
+Pratar profinet ",Untested,Gerät,B06,2026_00657
+Deltaco Nätverksskåp,"19""",Other,Computer,C11,2026_00658
+HP 415D SWR-mätare,SWR-mätare.,Untested,Instrument,C11,2026_00659
+2st SEW MOVIDRIVE,"400V 3-fas in, 2.4 kVA ut.
+0-180 Hz
+Pratar profinet ",Untested,Gerät,B06,2026_00660
+Två stora motorer ,"DAIFUKU Modell:SSB060FN511
+Serienummer: SB555 5
+Datum: 1998-01",Untested,Gerät,FRI,2026_00661
+Vintage Chalmers-polotröja,Svart polotröja med gammal Chalmers-logga. Det var bättre förr. Kan behöva tvättas en del. Mannekäng och svetshjälm ingår ej.,Tested,Miscellaneous,C12,2026_00662
+Anytone CB Transreciever ,Väldigt liten och söt. Hoppas den hittar ett bra hem,Lights up,Radio,B06,2026_00663
+Circuit Magnification Meter - Marconi instruments,,Untested,Instrument,C12,2026_00664
+VHF/UHF diplexer,"MASPRO HD2, 2m och 70cm",Untested,Radio,C12,2026_00665
+EAG Digivisior Mk. 2,"6 moduler. 5/6 lampor funkar, enkelt utbytbara. Siffror snurrar. Charmig display med hög nostalgifaktor.",Tested,Nostalgia,C12,2026_00666
+Infinity baslåda,Baslåda.  Resistans uppmätt för kontakter på baksidan. Baslådan är annars i gott skick.,Untested,Audio,C12,2026_00667
+Motorola ENLN4056 TRICK,En styrbox som kopplar ihop två mobilradios,Untested,Radio,C12,2026_00668
+APC Back-UPS Pro 900,Apc UPS utan fungerande batteri. verkar fungera annars,Other,Power supply,C11,2026_00669
+Söt gigabitswitch,"D-Link DGS-105
+5 portar
+5V DC jack",Untested,Miscellaneous,C12,2026_00670
+NI-DAQ 7 PCI ,"Oanvänt I antistatpåse, manual, kabel och drivrutiner på CD. ",Oöppnad,Instrument,C12,2026_00671
+Icom PS 55 ,Ett nätagg med 13.8V 20A output ,Untested,Power supply,C12,2026_00673
+3-fas potentiometer ,25A 2.8Ω,Tested,Gerät,B06,2026_00674
+3M 2080 Data Display,I fint fodral. ,Untested,Nostalgia,C12,2026_00675
+Rohde & Schwarz BN413116,Effekttestare för SMDF/SMDA.,Untested,Instrument,C12,2026_00676
+Copeland kylkompressor,"DKJB-75-EWL-000, 550W, kör trefas, max tryck 25/20.5bar",Untested,Gerät,FRI,2026_00677
+Del av kylaggregat,"Kylare med fläkt, buffert för köldmedium, och kompressor CAJ2432Z. Gjord för R404A, enfas",Untested,Gerät,FRI,2026_00678
+Motor,Leroy Somer trefasmotor cirkus 1.1kW,Untested,Gerät,C12,2026_00679
+3-fasmotor,1.5kw med kilremshjul temperaturvakt i lindningarna,Untested,Gerät,B06,2026_00680
+Delta HMI touchskärm/automationsgränssnitt ,Delta DOP-B05S101. Montering och kablage i orginal låda.,Untested,Gerät,B06,2026_00681
+Metcal STSS-PS2V-02,Lödstation,Lights up,Gerät,B06,2026_00682
+Advance instruments OS250 oscilloskop,10 MHz med extra charm. Två kanaler. ,Tested,Instrument,C12,2026_00683
+U.S Army BC-1323-A Fältinspelare,Del av ett ljudinspelningssystem för att hitta riktning och avstånd till fientlig eldgivning från handvapen. Massa goa rör på insidan.,Untested,Gerät,A05,2026_00684
+Datamark DM-6403C,Vintage kasettspelare.,Untested,Nostalgia,C12,2026_00685
+HP 1740A oscilloskop ,"Ett 100MHz oscilloskop med två kanaler. Den startar ej. Okänt fel, men kanske funkar igen om man är lite kunnig",Doesn't work,Instrument,C12,2026_00686
+Apple eMac,Nätdel är trasig pågrund av döende kondningar som har kräkts.,Doesn't work,Computer,A05,2026_00687
+Träplanka och metall,Det här kan man bygga något av...,Tested,Miscellaneous,FRI,2026_00688
