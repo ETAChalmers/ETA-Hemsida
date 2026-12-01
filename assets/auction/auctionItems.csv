@@ -846,3 +846,52 @@ Datamark DM-6403C,Vintage kasettspelare.,Untested,Nostalgia,C12,2026_00685
 HP 1740A oscilloskop ,"Ett 100MHz oscilloskop med två kanaler. Den startar ej. Okänt fel, men kanske funkar igen om man är lite kunnig",Doesn't work,Instrument,C12,2026_00686
 Apple eMac,Nätdel är trasig pågrund av döende kondningar som har kräkts.,Doesn't work,Computer,A05,2026_00687
 Träplanka och metall,Det här kan man bygga något av...,Tested,Miscellaneous,FRI,2026_00688
+Newtronics Model200TPC Funktionsgenerator,100Mhz och fungerar bra,Tested,Instrument,A05,2026_00689
+Lådor,"Fint skick, håller saker (om du vill). Man kan ta av fram och baksida, kommer dock bara med ett set fram- och baksida. Godtycklig plåt kan bli ny baksida",Tested,Miscellaneous,C12,2026_00690
+Gasanalysator?,Infraröd gasanalysator för kolmonoxid?,Untested,Instrument,C12,2026_00691
+Monitor Fujitsu E19-9 ECO Model E19-5,,Lights up,Computer,B06,2026_00692
+InFocus Projektor,1024x768 upplösning. Alla tillbehör finns. ,Tested,Video,A05,2026_00693
+Ca 7m 25G1.5mm2 kabel,"Kabeltec Flex-JZ, från 2019",Other,Miscellaneous,B06,2026_00694
+TDS 210 Oscilloskop ,"60 MHz 2 kanaler, båda funkar",Tested,Instrument,B06,2026_00695
+RadioShack AC Ammeter och multimeter,Ammärarn går inte att testa men ger utslag,Tested,Instrument,B06,2026_00696
+Biltema verktygssats,Verkar inte sakna något och i riktigt fint skick.,Other,Miscellaneous,B06,2026_00697
+TDS 210 Oscilloskop,"60 MHz
+Dual chanel
+",Tested,Instrument,B06,2026_00698
+Tektronix 2215 osc,"60 MHz. Lite dålig, något verkar glappa eller något. Kan få signal om man lyckas övertyga den",Lights up,Instrument,B06,2026_00699
+Multimeter,Data Precision 1350.,Tested,Instrument,B07,2026_00700
+HAMEG HM 203-6 Oscilloskop ,2 kanaler på 20MHz. Fungerar 🤤 bra,Tested,Instrument,C12,2026_00701
+Övervakningskamera,Hitachi solid state camera Antagligen 9VDC 0.3A (får 503-error när jag försöker komma åt mer info),Untested,Video,B07,2026_00702
+Siemens SIMATIC ET 200pro IWLAN,Monterad enhet som rapporterar mätdata via internet eller trådat,Untested,Gerät,C12,2026_00703
+Stag Eclipse programmeringsenhet,"Snackar RS232/parallell, fint masking för programmering av (E)EPROMs och dylikt. Fläkt låter konstigt. Medföljer PLCC, DIP adaptrar",Lights up,Gerät,C12,2026_00704
+"Oscilloscope, HAMEB HM 408",,Tested,Instrument,A05,2026_00705
+20 MHz osc,Hameg HM 203-6. Båda kanaler funkar,Tested,Instrument,B07,2026_00706
+Feedback Funktions generator FG601,Upp till 10 MHz,Tested,Instrument,C12,2026_00707
+Sony HandyCam HDR-SR5 Kamera,"4 Megapixels
+1080P 40Gb minne
+Nightshot
+Fungerar
+Laddare och väska medföljer",Tested,Video,A05,2026_00708
+Point2point RF over fiber rack,"2st 10MHz-3GHz RX, 2st DC-10MHz RX. FC/APC fiberkontakter.",Lights up,Instrument,A05,2026_00709
+Fluke 8840 Multimeter,Spänning och ström funkar,Tested,Instrument,A05,2026_00710
+Tektronix 2246A Oscilloskop,100 MHz med 4 kanaler. Fungerar bra,Tested,Instrument,A05,2026_00711
+Marion multi-ranger,Kanske funkar,Untested,Instrument,C12,2026_00712
+Nätaggregat ,"35V 1,1A eller 15V 2A nätaggregat ",Tested,Power supply,C12,2026_00713
+160 MHz counter,Racal dana 1991 nanosecond universal counter,Tested,Instrument,B07,2026_00714
+HP 5315A universal counter,Fungerar bra. 8 värde siffror upp till 100 MHz. Med 2 kanaler,Tested,Instrument,B07,2026_00715
+Unit R-C Ocillator - General Radio Company ,"20C till 500kC
+Lyser upp men ger inte fin våg på varken sinus eller fyrkant.",Lights up,Instrument,C12,2026_00716
+geodos psion,Någon gammal handdator för lantmäteri ,Untested,Gerät,C12,2026_00717
+Väska,"Ca 32x27x15 cm
+Stollen som leker modell ingår ej",Tested,Miscellaneous,C12,2026_00718
+PM 3214 oscilloskop ,"0-25 MHz, 2 kanaler fin skärm",Tested,Instrument,C12,2026_00719
+Wavetek Functions generator model 21,"Två outputs,  upp till 11 MHz",Tested,Instrument,C12,2026_00720
+"Function generator, GW GFG-8015G",,Tested,Instrument,B07,2026_00721
+Farnelll LS30-10,"Output 30 VDC, 10A
+Rattar glappar 
+Spänning och strömbegränsning funktionell 
+
+",Doesn't work,Gerät,C12,2026_00722
+IMAX B6AC Batteriladdare,"Laddar Lilon/LiPo/LiFe 1-6 celler
+NiCd/NiMH 1-15 celler",Untested,Miscellaneous,B07,2026_00723
+GRAPHTEC thermal arraycorder WR9000,16 kanals voltmeter 500 volt p2p,Tested,Instrument,A05,2026_00724
